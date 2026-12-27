@@ -1,3 +1,4 @@
+import Syles from "../css/cart.module.css"
 export default function Cart({ Addcart }) {
   return (
     <div className="container d-flex justify-content-center mt-1">
