@@ -1,0 +1,16 @@
+.parnt {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+  width: 550px;
+  height: 550px;
+}
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.btn button {
+  background-color:white;
+}

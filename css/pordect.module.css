@@ -1,0 +1,64 @@
+
+.ro{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 1fr;
+    gap: 10px;
+}
+.cd{
+    display: flex;
+    padding: 10px;
+    color: goldenrod;
+}
+.cd img{
+    max-width: 200px;
+    max-height: 200px;
+}
+.crd{
+    background-color: white;
+    padding: 10px;
+    color: goldenrod;
+
+}
+.crd img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.divppro{
+margin-right: 10px;
+margin-top: 10px;
+padding: 10px;
+}
+.divp {
+  display: flex;
+  justify-content: space-between;
+}
+a{
+    display: block;
+    margin-bottom: 10px;
+}
+button{
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+.continer{
+  padding-left:10px;
+  padding-right: 10px;
+}
+@media (max-width: 992px) {
+  .ro {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+  }
+}
+@media (max-width: 480px) {
+  .ro {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    justify-content: center;
+  }
+}
